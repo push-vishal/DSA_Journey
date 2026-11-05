@@ -31,6 +31,12 @@ int main(){
     vector<int> Vishal = { 1 , 3 , 5 , 7};
     cout<<"Size of Vishal :"<<Vishal.size()<<endl;
     cout<<"Capacity of Vishal :"<<Vishal.capacity()<<endl;
+
+    // for (int i =0 ; i<Vishal.size(); i++)
+    // cout<<Vishal[i]<<" ";
+
+    for(auto i : Vishal)
+    cout << i << " ";
     
     return 0;
 }
