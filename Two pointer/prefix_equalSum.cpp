@@ -34,3 +34,6 @@ int main(){
 
     cout<<divide(v , n);
 }
+
+// T.C = O(N)
+// S.C = O(1)
